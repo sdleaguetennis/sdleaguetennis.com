@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400" width="360" height="400" role="img" aria-label="SD League Tennis"><title>SD League Tennis</title>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2D98A"/><stop offset="0.5" stop-color="#E2B93B"/><stop offset="1" stop-color="#C49A22"/>
+    </linearGradient>
+    <linearGradient id="navyFace" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#123A66"/><stop offset="1" stop-color="#071A33"/>
+    </linearGradient>
+    <linearGradient id="court" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#23855C"/><stop offset="1" stop-color="#15593C"/>
+    </linearGradient>
+    <radialGradient id="ball" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#E4EE6A"/><stop offset="1" stop-color="#B9CB22"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(60 4)">
+  <g>
+    <path d="M120 10 L226 40 V132 C226 196 182 238 120 262 C58 238 14 196 14 132 V40 Z" fill="url(#gold)"/>
+    <path d="M120 24 L213 50 V131 C213 188 174 226 120 248 C66 226 27 188 27 131 V50 Z" fill="url(#navyFace)"/>
+    <path d="M62 66 H178 L196 176 H44 Z" fill="url(#court)" stroke="#F4F1E8" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M74 66 L60 176 M166 66 L180 176" stroke="#F4F1E8" stroke-width="2.2"/>
+    <path d="M68 110 H172 M66 134 H174" stroke="#F4F1E8" stroke-width="2.2"/>
+    <path d="M120 110 V134" stroke="#F4F1E8" stroke-width="2.2"/>
+    <path d="M50 121 H190" stroke="#0B2545" stroke-width="5"/>
+    <path d="M50 121 H190" stroke="#FFFFFF" stroke-width="1.6" stroke-dasharray="3 2"/>
+    <g stroke="#F4F1E8" stroke-width="4.5" stroke-linecap="round" fill="none">
+      <g transform="rotate(-38 120 150)">
+        <ellipse cx="120" cy="128" rx="17" ry="22" fill="#0B2545"/>
+        <path d="M120 150 V196"/>
+      </g>
+      <g transform="rotate(38 120 150)">
+        <ellipse cx="120" cy="128" rx="17" ry="22" fill="#0B2545"/>
+        <path d="M120 150 V196"/>
+      </g>
+    </g>
+    <g stroke="#C8D82E" stroke-width="0.9" opacity="0.85">
+      <g transform="rotate(-38 120 150)"><path d="M108 118 H132 M107 128 H133 M108 138 H132 M114 110 V146 M120 107 V149 M126 110 V146"/></g>
+      <g transform="rotate(38 120 150)"><path d="M108 118 H132 M107 128 H133 M108 138 H132 M114 110 V146 M120 107 V149 M126 110 V146"/></g>
+    </g>
+    <circle cx="120" cy="150" r="15" fill="url(#ball)" stroke="#0B2545" stroke-width="2.5"/>
+    <path d="M107 142 C114 147 114 153 107 158 M133 142 C126 147 126 153 133 158" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+    <path d="M40 206 C58 198 72 214 90 206 C108 198 122 214 140 206 C158 198 172 214 190 206" fill="none" stroke="url(#gold)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M52 218 C68 211 80 225 96 218 C112 211 124 225 140 218 C156 211 168 225 184 218" fill="none" stroke="#7FB7D9" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+  </g></g>
+  <text x="180" y="330" text-anchor="middle" font-family="'Libre Franklin', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="46" letter-spacing="1" fill="#0B2545">SD LEAGUE <tspan fill="#1B6B4A">TENNIS</tspan></text>
+  <text x="180" y="366" text-anchor="middle" font-family="'Libre Franklin', 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="16" letter-spacing="3.6" fill="#5B6B7A">SAN DIEGO TEAM TENNIS LEAGUE</text>
+</svg>
